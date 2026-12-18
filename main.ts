@@ -41,7 +41,7 @@ const MAX_RUNUP = 1.5; // price over create price, minus 1
 const MAX_DEV_BUY_SOL = 3; // creator's own opening buy
 
 // Sizing and exits.
-const STAKE_SOL = 0.12;
+const STAKE_SOL = 0.25;
 const MIN_BUY_SOL = 0.011;
 const BUY_SLIP_BPS = 3000;
 const TAKE_PROFIT = 0.15;
