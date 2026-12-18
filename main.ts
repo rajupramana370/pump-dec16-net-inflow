@@ -33,8 +33,8 @@ const CURVE_FEE = 0.0125; // protocol + creator fallback, as a share of the trad
 
 // Entry: only the opening tape, only when it looks clean.
 const MIN_AGE = 1; // slots since CreateEvent
-const MAX_AGE = 6;
-const MAX_BUYERS = 4; // distinct non-creator buyers seen so far
+const MAX_AGE = 3;
+const MAX_BUYERS = 3; // distinct non-creator buyers seen so far
 const MIN_REAL_SOL = 0.5;
 const MAX_REAL_SOL = 25;
 const MAX_RUNUP = 1.5; // price over create price, minus 1
@@ -44,11 +44,11 @@ const MAX_DEV_BUY_SOL = 3; // creator's own opening buy
 const STAKE_SOL = 0.12;
 const MIN_BUY_SOL = 0.011;
 const BUY_SLIP_BPS = 3000;
-const TAKE_PROFIT = 0.3;
-const STOP_LOSS = 0.08;
+const TAKE_PROFIT = 0.15;
+const STOP_LOSS = 0.12;
 const TRAIL_ARM = 0.1;
 const TRAIL = 0.12;
-const MAX_HOLD = 15; // slots
+const MAX_HOLD = 10; // slots
 const BIG_SELL_SHARE = 0.15; // single sell vs real reserve: leave at once
 
 // Guardrail probes (fallback only).
