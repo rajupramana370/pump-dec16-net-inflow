@@ -44,11 +44,11 @@ const MAX_DEV_BUY_SOL = 3; // creator's own opening buy
 const STAKE_SOL = 0.12;
 const MIN_BUY_SOL = 0.011;
 const BUY_SLIP_BPS = 3000;
-const TAKE_PROFIT = 0.18;
-const STOP_LOSS = 0.1;
+const TAKE_PROFIT = 0.3;
+const STOP_LOSS = 0.08;
 const TRAIL_ARM = 0.1;
 const TRAIL = 0.12;
-const MAX_HOLD = 25; // slots
+const MAX_HOLD = 15; // slots
 const BIG_SELL_SHARE = 0.15; // single sell vs real reserve: leave at once
 
 // Guardrail probes (fallback only).
